@@ -22,9 +22,12 @@ claim + quote ─> is the quote in the source? ─> stored as a draft ─> 3 che
 
 ## Try it, free
 
-Needs Node 22 and a `neuron-engine` that has `mcp-neuron`. No release has it yet: build the commit in `ENGINE`.
+Needs macOS or Linux, Node 22 and `neuron-engine` v0.22.0 or later:
 
 ```sh
+cargo install --git https://github.com/overfocus/agent-neuron --rev 11d9a977f05eeb48a69078789c5e568546dad18c --locked agent-neuron-engine-rs
+git clone https://github.com/overfocus/agent-neuron-tortoise
+cd agent-neuron-tortoise
 npm run demo
 ```
 
@@ -69,7 +72,10 @@ A checker is any command that reads the question on its standard input and ends 
 - **No confidence is shown.** A claim nobody has weighed yet scores 0.5 in Tortoise, which says nothing.
 - **Another writer can still win a race.** The last look and the promotion are two calls.
 - **Each claim costs up to three reviews**, and the claims go one at a time.
-- **Plain HTTP only**, so a Tortoise you host yourself. The hosted one is on `https`, which the engine doesn't speak.
+- **Tried only on a Tortoise we hosted ourselves**, at the commit in `TORTOISE`, with scripted checkers. The engine speaks `https`, but the
+  gate was never pointed at the hosted Tortoise.
+- **The first claim on a new server may fail.** Tortoise loads a language model on its first write, which can take longer than the 8 seconds it
+  allows itself. The gate says so and nothing goes live: send the claim again.
 - **Tortoise is source-available** (BUSL-1.1), not open source. Nothing of it is copied here.
 
 This is not part of Tortoise, and its makers have not looked at it. MIT.
