@@ -1,0 +1,15 @@
+{
+  "name": "agent-neuron-tortoise",
+  "version": "0.0.0",
+  "private": true,
+  "description": "A gate in front of Tortoise's memory: an agent-neuron network that decides which claims it may believe.",
+  "license": "MIT",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "bin": { "tortoise-gate": "bin/gate.mjs" },
+  "scripts": {
+    "check": "node --test --test-concurrency=4 test/*.test.mjs",
+    "check:real": "TORTOISE_REAL=1 node --test test/gate.test.mjs",
+    "demo": "node bin/demo.mjs"
+  }
+}
