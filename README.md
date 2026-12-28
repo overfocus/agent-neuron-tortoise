@@ -22,10 +22,10 @@ claim + quote ─> is the quote in the source? ─> stored as a draft ─> 3 che
 
 ## Try it, free
 
-Needs macOS or Linux, Node 22 and `neuron-engine` v0.22.0 or later:
+Needs macOS or Linux, Node 22 and `neuron-engine` v0.22.1 or later:
 
 ```sh
-cargo install --git https://github.com/overfocus/agent-neuron --rev 11d9a977f05eeb48a69078789c5e568546dad18c --locked agent-neuron-engine-rs
+cargo install --git https://github.com/overfocus/agent-neuron --rev e022a9b5acbc0708de5943582c856eab0cdda05d --locked agent-neuron-engine-rs
 git clone https://github.com/overfocus/agent-neuron-tortoise
 cd agent-neuron-tortoise
 npm run demo

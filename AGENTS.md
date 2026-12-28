@@ -2,7 +2,7 @@
 
 A gate in front of Tortoise's memory. Read [README.md](README.md) first.
 
-- Run `npm run check` before you finish. It needs `neuron-engine` v0.22.0 or later. No model, no Tortoise.
+- Run `npm run check` before you finish. It needs `neuron-engine` v0.22.1 or later. No model, no Tortoise.
 - `npm run check:real` runs the same scenarios on a real Tortoise, at `TORTOISE_MCP_URL`. It leaves test claims there: use a
   throwaway one. Run it when `lib/tortoise.mjs` or the commit in `TORTOISE` changes, and correct `test/tortoise.mjs` by what it shows.
 - Everything about Tortoise stays in `lib/tortoise.mjs`. The steps are in `lib/keeper.mjs`, which has no key and no state.
